@@ -1,4 +1,4 @@
 Ku-Polls   
-Home(/repo-name/wiki/Home)    
-Vision Statement     
-Requirements     
+[Home](../../wiki/Home)    
+[Vision Statement]     
+[Requirements]     
