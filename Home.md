@@ -1,4 +1,4 @@
 Ku-Polls   
-[Home](ku-polls/wiki/Home)    
+[Home](Home/wiki/Home)    
 [Vision Statement]     
 [Requirements]     
