@@ -1,8 +1,7 @@
+## Requirement
+
+
 ## Function
-1. Multiple choice
-2. View a previous submission
-3. Edit a previous submission
-4. Settings of form
-5. Automatic start and end date
-6. Number of survey items is unlimited
-7. Number of responses is unlimited
+1. Everyone views a previous submission after the poll ended
+2. User's verification on the website can edit a previous submission before the poll ended
+3. set start and end date
