@@ -1,5 +1,8 @@
 ##  Welcome to Ku-Polls wiki
-เอาไว้ทำอะไร 
+ These pages are primarily intended for those who wish to contribute to Ku-polls project by submitting bug reports, suggesting new features.
+
+##  What are the Ku-Polls
+  In Ku-Polls project, Users can create polls or survey and collect the information from the others. 
 
 ## Links          
 [Home](Home/wiki/Home)    
