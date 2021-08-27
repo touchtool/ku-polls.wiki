@@ -1,9 +1,3 @@
-## Purpose
-1. Conduct polls or surveys    
-2. Input for making decisions
-3. Planning events
-4. Learning others preferences and ideas
-
 ## Function
 1. Multiple choice
 2. View a previous submission
