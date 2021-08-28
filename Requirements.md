@@ -8,5 +8,5 @@
 
 ## Function
 1. Everyone can view the poll result after the poll ended.
-2. User's verification on the website can edit a previous submission before the poll ended.
-3. User can set start and end date.
+2. Verified users can edit a previous submission before the poll ended.
+3. Users can set start and end date.
