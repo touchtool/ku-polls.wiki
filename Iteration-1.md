@@ -11,3 +11,12 @@ A working web app that displays poll questions, allows a visitor to select a pol
 6. Poll questions are created using the admin interface(only admin).
 
 ## Acceptance Criteria
+1. Application runs, displays list of current poll questions.
+2. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selected choice will add the vote count of selected choice.
+3. After user submits his choice, application shows vote totals for each answer to a question.
+4. Application passes all unit tests.
+5. All navigation links work correctly.
+6. Application has some CSS styling and text is easy to read.
+7. Application has at least 2 interesting questions.    
+     - delete "What's up?"
+8. All code committed to Github on `iteration1` branch and merged into `master`.
