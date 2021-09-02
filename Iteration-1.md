@@ -11,7 +11,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 6. Poll questions are created using the admin interface(only admin).
 
 ## Tasks
-All tasks should be recorded on [[Project Board for Iteration 1.]](#projects/iteration-1)
+All tasks should be recorded on [[Project Board for Iteration 1.]](/touchtool/ku-polls/projects/1)
 
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Create a polls application with Question and Choice model classes (Tutorial part 2).
