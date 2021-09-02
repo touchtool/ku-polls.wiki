@@ -10,7 +10,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface(only admin).
 
-Tasks
+## Tasks
 All tasks should be recorded on [[Project Board for Iteration 1.]](iteration-1)
 
 1. Create a task board on Github for this iteration, and enter tasks.
