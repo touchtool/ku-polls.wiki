@@ -2,6 +2,9 @@ The objective of this iteration is to improve the navigation and page layout, an
 Another objective is to externalize configuration data for security and portability.
 
 ## Features and Enhancements
+
+All tasks should be recorded on [[Project Board for Iteration 2.]](/touchtool/ku-polls/projects/2)
+
 1. In the Question class, add an `end_date` attribute that is the ending date for voting.     
      - You need run migrations after this, to update the database schema.      
 
