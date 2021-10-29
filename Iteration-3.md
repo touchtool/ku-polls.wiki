@@ -1,6 +1,4 @@
-## Goals
-
-All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku-polls/projects/3)    
+## Goal
 
 1. Add User to KU Polls so a User can login with username and password.
 
@@ -21,3 +19,7 @@ All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku
 3. Non-users and Users can view the result of the poll.
 
 4. Display selected vote score that the user already voted.
+
+
+***
+All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku-polls/projects/3)   __ 
