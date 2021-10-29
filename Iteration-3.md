@@ -20,6 +20,6 @@
 
 4. Display selected vote score that the user already voted.
 
+## Tasks
 
-***
 All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku-polls/projects/3)
