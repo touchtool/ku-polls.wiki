@@ -22,4 +22,4 @@
 
 
 ***
-All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku-polls/projects/3)   __ 
+All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku-polls/projects/3)
