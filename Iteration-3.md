@@ -15,6 +15,9 @@ All tasks should be recorded on [[Project Board for Iteration 3.]](/touchtool/ku
 ## Feature
 
 1. User can vote only one vote per poll.
+
 2. User can change his vote when the polls still exist. 
+
 3. Non-users and Users can view the result of the poll.
+
 4. Display selected vote score that the user already voted.
